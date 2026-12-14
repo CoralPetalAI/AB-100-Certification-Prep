@@ -12,10 +12,17 @@ A **Petal Exam Prep** program from the Coral Petal AI Academy. You join Coral Pe
 This repository becomes your lab workspace for the whole program: the setup guide, the Nexa Air lab files and the
 learner resources arrive here before the first lessons open.
 
+## Course structure
+
+[AB-100 - Agentic AI Business Solutions Architect Certification Prep - Course Structure.pdf](AB-100%20-%20Agentic%20AI%20Business%20Solutions%20Architect%20Certification%20Prep%20-%20Course%20Structure.pdf) lists every course, module and lesson, with the quizzes,
+projects and final exam, in the order you take them.
+
 ## Repository layout
 
 ```
 README.md                     this file
+AB-100 - Agentic AI Business Solutions Architect Certification Prep - Course Structure.pdf
+                              every course, module and lesson, with the quizzes, projects and final exam
 .gitignore                    keeps generated data out of GitHub
 assets/                       logos for this README
 ```
@@ -24,6 +31,9 @@ assets/                       logos for this README
 
 Book a 1:1 session with a Coral Petal AI instructor, ask the Petal Agents on your student dashboard, or post in
 the Slack community. Learn more at [coralpetal.ai](https://coralpetal.ai).
+
+This program prepares you for Microsoft's AB-100 exam. Coral Petal AI is not affiliated with or endorsed by Microsoft, and the
+Microsoft Certification comes only from passing Microsoft's exam.
 
 ---
 
